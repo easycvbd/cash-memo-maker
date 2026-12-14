@@ -1,48 +1,36 @@
-# 🧾 Cash Memo Maker — Easy CV BD | ক্যাশ মেমো মেকার অনলাইন
+# ক্যাশ মেমো মেকার অনলাইন — Cash Memo Maker Bangladesh
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+দোকান বা ছোট ব্যবসার জন্য হাতে লেখা মেমো খাতার বদলে Easy CV BD-এর **digital cash memo generator** দিয়ে মোবাইল থেকেই পেশাদার রসিদ তৈরি করুন — দোকানের লোগো, পণ্যের তালিকা, হিসাব ও payment তথ্যসহ print-ready মেমো এক মিনিটে।
 
-**Make a cash memo for your shop/business in Bangladesh** with the Easy CV BD tool — items, quantity, price and total — then download/print for your customer.
+👉 **[ক্যাশ মেমো তৈরি করুন](https://easycvbd.com/tools/cash-memo-maker.php)**
 
-**Easy CV BD টুল দিয়ে বাংলাদেশে দোকান/ব্যবসার ক্যাশ মেমো তৈরি করুন** — পণ্য, পরিমাণ, দাম ও মোটসহ — তারপর কাস্টমারের জন্য ডাউনলোড/প্রিন্ট করুন।
+## মেমোতে যা যা থাকে
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **শপের তথ্য ও লোগো** — দোকান/ওয়ার্কশপের নাম, ঠিকানা, মোবাইল ও নিজের লোগো upload
+- **গ্রাহক ও মেমো নম্বর** — customer name, invoice no ও তারিখ
+- **আইটেম তালিকা** — বিবরণ, পরিমাণ (qty), দর (rate) ও সাইজ/কালার নোট; মোট নিজে থেকেই হিসাব হয়
+- **ডেলিভারি চার্জ** — ঢাকা / ঢাকার বাইরে / নিজের মতো করে নির্ধারণ
+- **ডিসকাউন্ট ও অগ্রিম** — টাকা বা শতাংশে ছাড়, অগ্রিম পেয়েছেন কিনা তার হিসাব
+- **Payment পদ্ধতি** — Cash on Delivery, বিকাশ, নগদ, রকেট, ব্যাংক বা ক্যাশ; পরিশোধিত/বাকি সিলও দেখানো যায়
 
-## 🔗 Links / লিংক
+## Download, print ও save
 
-| Item | Link |
-|---|---|
-| 👉 Live tool / লাইভ টুল | https://easycvbd.com/tools/cash-memo-maker.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+তৈরি মেমো **PDF download**, সরাসরি **print** বা **share** করা যায়। মেমো save করে রাখলে পরে গ্রাহকের নাম, মেমো নম্বর বা আইটেম দিয়ে search করে তারিখ অনুযায়ী খুঁজে পাওয়া যায়।
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## কীভাবে ব্যবহার করবেন
 
-| English | বাংলা |
-|---|---|
-| Cash memo format for shops | দোকানের ক্যাশ মেমো ফরম্যাট |
-| Items, quantity, price & total | পণ্য, পরিমাণ, দাম ও মোট |
-| Download/print-ready memo | ডাউনলোড/প্রিন্ট-রেডি মেমো |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+1. শপের নাম, ঠিকানা ও লোগো বসান।
+2. গ্রাহকের তথ্য দিয়ে আইটেম একে একে যোগ করুন।
+3. ডেলিভারি, ডিসকাউন্ট ও payment ঠিক করে PDF download/print করুন।
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+## সাধারণ প্রশ্ন
 
-1. 👉 Open the live tool. / লাইভ টুল খুলুন।
-2. 🛒 Enter shop, customer and item details. / দোকান, কাস্টমার ও পণ্যের তথ্য দিন।
-3. 🖨️ Download/print the cash memo. / ক্যাশ মেমো ডাউনলোড/প্রিন্ট করুন।
+**মোবাইলে মেমো বানানো যাবে?**
+হ্যাঁ, মোবাইল ও কম্পিউটার দুটোতেই responsive layout-এ কাজ করে।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**বড় invoice-ও লাগবে?**
+[Invoice Maker](https://easycvbd.com/tools/invoice-maker.php) দিয়ে বিস্তারিত invoice তৈরি করুন।
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+---
 
-## 🔑 Keywords / কিওয়ার্ড
-
-`cash memo maker` · `cash memo format bangladesh` · `ক্যাশ মেমো মেকার` · `ক্যাশ মেমো ফরম্যাট` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Free to start? | ফ্রি কি? | ✅ Yes, in the browser. / হ্যাঁ, ব্রাউজারেই। |
-| For small shops? | ছোট দোকানের জন্য কি? | ✅ Yes, any shop/business. / হ্যাঁ, যেকোনো দোকান/ব্যবসা। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — ক্যাশ মেমো, invoice ও business tools: [easycvbd.com](https://easycvbd.com/)*
